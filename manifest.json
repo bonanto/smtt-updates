@@ -1,5 +1,16 @@
 {
- "app": {},
+ "app": {
+  "0": {
+   "build": "2026.1105",
+   "critical": true,
+   "info": "update_2026.1105.json",
+   "max_build": "",
+   "min_build": "2026.1010",
+   "notes": "Update to WBPSC Exam Mode: Introduce \"Retype\" Feature. Update to Progress and Result cards accordingly.",
+   "requires_reinstall": false,
+   "version": "0.1.0"
+  }
+ },
  "format": 1,
  "langs": {
   "dict": {
@@ -26,8 +37,9 @@
     ],
     "lang": "bn",
     "name": "Bengali",
-    "sha256": "2e3adda446abe7ccdabcd0306e325801d8f6794dcfbd5a4c8d48dd675969ed7c",
+    "sha256": "be7897ec80ff2f70405e02193938747eff4cb35a8dcced2672d5149d5aa17490",
     "size": 434075,
+    "tag": "dictlangs-2026.1105.1110",
     "zip": "dict_bn_BD_dc217bd6.zip"
    },
    "en_US": {
@@ -59,8 +71,9 @@
     ],
     "lang": "en",
     "name": "English",
-    "sha256": "a7d973daa91d0f17eefed38e43cae450e1e77aee8c6b8b08b98d9cffc381d5e6",
+    "sha256": "b79bebd38bcc6b23efc6f5bf7d235f95383dec46ecf9797ee834df2ac8163738",
     "size": 206209,
+    "tag": "dictlangs-2026.1105.1110",
     "zip": "dict_en_US_f6245037.zip"
    },
    "hi_IN": {
@@ -70,12 +83,6 @@
       "scope": "common",
       "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
       "size": 18009
-     },
-     {
-      "name": "Copyright_hi_IN.txt",
-      "scope": "lang",
-      "sha256": "67e86e61e452247c2c491b63629799dec1d6dd4cf4aae47548f5141cf3707098",
-      "size": 834
      }
     ],
     "files": [
@@ -92,13 +99,15 @@
     ],
     "lang": "hi",
     "name": "Hindi",
-    "sha256": "4de512559223616d634702eb28c5a5bffe8faf078cfa8674f327029d610cdf30",
-    "size": 1281585,
-    "zip": "dict_hi_IN_75d24aad.zip"
+    "sha256": "5c3306f4741041c607f71b68005951d8a79a250cf3f5373717744908bdef4cfc",
+    "size": 1280895,
+    "tag": "dictlangs-2026.1105.1110",
+    "zip": "dict_hi_IN_861212c3.zip"
    }
   },
   "ocr": {
    "ben": {
+    "docs": [],
     "files": [
      {
       "name": "ben.traineddata",
@@ -108,11 +117,13 @@
     ],
     "lang": "bn",
     "name": "Bengali",
-    "sha256": "44d97ec1715522560efbc5a8c710e7b4ec97be4dcb225c48f19c2d5252250bbe",
-    "size": 10338332,
+    "sha256": "4f54fc8448f67bc10504e8981a585d9d12904eae252fc5bb71adaabef139b075",
+    "size": 10338337,
+    "tag": "ocrlangs-2026.1105.1057",
     "zip": "ocr_ben_3294515b.zip"
    },
    "eng": {
+    "docs": [],
     "files": [
      {
       "name": "eng.traineddata",
@@ -122,11 +133,13 @@
     ],
     "lang": "en",
     "name": "English",
-    "sha256": "a6591101eed99e702de074b2aa20fd04e64e6c68b19bd7bdf155bee5c95190bc",
-    "size": 12815092,
+    "sha256": "fc258ade99cbc0b7a35c292cffd40038cac067d61a2569e6c724884c6a74b08a",
+    "size": 12815097,
+    "tag": "ocrlangs-2026.1105.1057",
     "zip": "ocr_eng_510cdbce.zip"
    },
    "hin": {
+    "docs": [],
     "files": [
      {
       "name": "hin.traineddata",
@@ -136,11 +149,12 @@
     ],
     "lang": "hi",
     "name": "Hindi",
-    "sha256": "d6d53761debf7bca4e18c691ddc183a02b5082431bfb253d7d2450c2fe7aa579",
-    "size": 11315456,
+    "sha256": "0db1e336641da0a8c9fcbe793ccacb888b7e706cdcb4c05b58adb45950a48319",
+    "size": 11315460,
+    "tag": "ocrlangs-2026.1105.1057",
     "zip": "ocr_hin_b10444d7.zip"
    }
   }
  },
- "updated": "2026-10-20 02:23"
+ "updated": "2026-11-05 11:10"
 }
