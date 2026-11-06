@@ -11,6 +11,12 @@
    "version": "0.1.0"
   }
  },
+ "db": {
+  "critical": false,
+  "info": "update_1.2.json",
+  "notes": "Update to Passages. Added Several English and Bengali Passages in different categories.",
+  "version": "1.2"
+ },
  "format": 1,
  "langs": {
   "dict": {
@@ -156,5 +162,5 @@
    }
   }
  },
- "updated": "2026-11-05 11:10"
+ "updated": "2026-11-06 12:48"
 }
