@@ -6,7 +6,7 @@
    "info": "update_2026.1105.json",
    "max_build": "",
    "min_build": "2026.1010",
-   "notes": "Update to WBPSC Exam Mode: Introduce \"Retype\" Feature. Update to Progress and Result cards accordingly.",
+   "notes": "Critical Updates and Fixes to the App, and Typing Engine",
    "requires_reinstall": false,
    "version": "0.1.0"
   }
@@ -14,7 +14,7 @@
  "db": {
   "critical": false,
   "info": "update_1.2.json",
-  "notes": "Update to Passages. Added Several English and Bengali Passages in different categories.",
+  "notes": "Updated Passage Database to v1.2 Added several English and Bengali Passages acorss different categories.",
   "version": "1.2"
  },
  "format": 1,
@@ -162,5 +162,5 @@
    }
   }
  },
- "updated": "2026-11-06 12:48"
+ "updated": "2026-11-06 14:11"
 }
