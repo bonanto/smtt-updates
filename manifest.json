@@ -1,14 +1,14 @@
 {
  "app": {
   "0": {
-   "build": "2026.1105",
+   "build": "2026.1214",
    "critical": true,
-   "info": "update_2026.1105.json",
+   "info": "update_2026.1214.json",
    "max_build": "",
    "min_build": "2026.1010",
-   "notes": "Critical Updates and Fixes to the App, and Typing Engine",
+   "notes": "SM Type Test v0.1.1 (Build 2026.1214) New: Companion Source for Hardcopy mode (use your Android as the source; needs the upcoming Android app). New: Add your own source passages in Softcopy modes with the Custom/Practice profile . New: Optional crash reporting, sent only with your permission.",
    "requires_reinstall": false,
-   "version": "0.1.0"
+   "version": "0.1.1"
   }
  },
  "db": {
@@ -162,5 +162,5 @@
    }
   }
  },
- "updated": "2026-11-06 14:11"
+ "updated": "2026-12-17 20:18"
 }
