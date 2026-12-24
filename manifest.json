@@ -1,12 +1,12 @@
 {
  "app": {
   "0": {
-   "build": "2026.1214",
+   "build": "2026.1220",
    "critical": true,
-   "info": "update_2026.1214.json",
+   "info": "update_2026.1220.json",
    "max_build": "",
    "min_build": "2026.1010",
-   "notes": "SM Type Test v0.1.1 (Build 2026.1214) New: Companion Source for Hardcopy mode (use your Android as the source; needs the next Android app version). New: Add your own source passages for the Custom/Practice profile. New: Optional crash reporting, sent only with your permission.",
+   "notes": "SM Type Test v0.1.1 (Build 2026.1214) (See details in Whats New). Critical Fix: Update system and Updater issues and bugs. New: Companion Source for Hardcopy mode New: Add your own source passages for the Custom/Practice profile. New: Optional crash reporting, sent only with your permission.",
    "requires_reinstall": false,
    "version": "0.1.1"
   }
@@ -162,5 +162,5 @@
    }
   }
  },
- "updated": "2026-12-18 12:42"
+ "updated": "2026-12-24 08:11"
 }
