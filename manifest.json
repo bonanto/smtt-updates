@@ -1,12 +1,12 @@
 {
  "app": {
   "0": {
-   "build": "2026.1220.0134",
+   "build": "2026.1226",
    "critical": true,
-   "info": "update_2026.1220.0134.json",
+   "info": "update_2026.1226.json",
    "max_build": "",
    "min_build": "2026.1010",
-   "notes": "An extension update to build 2026.1220. Fixes some issues with Updates and Update deliveries. See what's new.",
+   "notes": "An extension update to build 2026.1220. Critical update: fixes the update loop and secure connection errors, and lets interrupted downloads resume. You now choose when to install. Also adds offline updates, your own passages in Softcopy modes, optional crash reports and other improvements.",
    "requires_reinstall": false,
    "version": "0.1.1"
   }
@@ -162,5 +162,5 @@
    }
   }
  },
- "updated": "2026-12-26 02:26"
+ "updated": "2026-12-26 04:00"
 }
