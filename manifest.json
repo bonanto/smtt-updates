@@ -1,12 +1,12 @@
 {
  "app": {
   "0": {
-   "build": "2026.1220",
+   "build": "2026.1220.0134",
    "critical": true,
-   "info": "update_2026.1220.json",
+   "info": "update_2026.1220.0134.json",
    "max_build": "",
    "min_build": "2026.1010",
-   "notes": "SM Type Test v0.1.1 (Build 2026.1214) (See details in Whats New). Critical Fix: Update system and Updater issues and bugs. New: Companion Source for Hardcopy mode New: Add your own source passages for the Custom/Practice profile. New: Optional crash reporting, sent only with your permission.",
+   "notes": "An extension update to build 2026.1220. Fixes some issues with Updates and Update deliveries. See what's new.",
    "requires_reinstall": false,
    "version": "0.1.1"
   }
@@ -162,5 +162,5 @@
    }
   }
  },
- "updated": "2026-12-24 08:11"
+ "updated": "2026-12-26 02:26"
 }
