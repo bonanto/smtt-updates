@@ -4,14 +4,14 @@ Online/Automatic Updates for SM Type Test (SMTT)
 
 **Current Version:** 0.1.1
 
-**Current Build:**   2026.1220.0134
+**Current Build:**   2026.1226
 
-**Delta (D) Applies to:**      v0.1.1-build 2026.1220
+**Delta (D) Applies to:**      v0.1.1-build 2026.1105
 
-**Cumulative (C) Applies to:** v0.1.0-build 2026.1010, build 2026.1105, v0.1.1-build 2026.1214
+**Cumulative (C) Applies to:** v0.1.0-build 2026.1010, build 2026.1105, v0.1.1-build 2026.1214, build 2026.1220.
 
 ## Known Issues: 
-**build 2026.1105, 2026.1214**
+**build 2026.1105, 2026.1214, 2026.1220**
 
 - Some Windows 10 Computers may face issues with Downloading the updates due to Root certificate issues. 
 
@@ -21,6 +21,6 @@ Online/Automatic Updates for SM Type Test (SMTT)
 
 - On slower networks update might fail to download, update residue part files are not removed. and some more issues. See What's New in Build 2026.1220.0134
 
-**Fix:** Update App to 2026.1220.0134 or later (if available). 
+**Fix:** Update App to 2026.1226 (or later if available). 
 
 
